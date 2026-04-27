@@ -1,0 +1,10 @@
+{
+	"primaryColor": "#FF86D8FF",
+	"secondaryColor": "#FFB8A7FF",
+	"glassBlurSigma": 12.0,
+	"glassOpacity": 0.6,
+	"borderColor": "#66FFFFFF",
+	"defaultFontFamily": "Roboto",
+	"transitionDurationMs": 300,
+	"responsiveMode": true
+}
